@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+        #contenedor {
+            /*Justify-content= alineacion horizontal
+            flex-start= izquierda;
+            center: centrado
+            flex-end: derecha;
+            space-around: reparte el tamaño entre los hijos y el borde
+            space-between: reparte el espacio SOLO entre los hijos
+            */
+            display: flex;
+            justify-content: space-between;
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua;
+            /* aling-items: como alineacion vertical
+            center: se centra verticalmente
+            flex-start: arriba
+            flex-end: abajo
+            stretch: ocupa todo el alto del contenedor
+            */
+            align-items: stretch;
+            /*
+            flex-wrap:wrap: permite romperse en lineas
+            */
+            flex-wrap: wrap;
+        }
+        .hijo {background-color: pink;
+        border:  2px solid red;
+        }
+        #h1 {
+            width: 100%;
+        }
+        #h2,#h3 {
+            width: 50%;
+        }
+        header {
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url("https://media.istockphoto.com/id/1892179107/es/foto/autos-abren-el-cap%C3%B3-estacionado-en-el-garaje-para-servicio-de-reparaci%C3%B3n-y-mantenimiento.jpg?s=612x612&w=0&k=20&c=7ZufJ8gyPUyZOfmFDGSWz-a9gVqLkkdAW8YBLPuN7Co=");
+            background-size: cover;
+        }
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 3px 3px 3px black;
+        }
+        nav a:hover {
+            font-weight: bold;
+            color: yellow;
+        }
+        nav a:active {
+            font-weight: bold;
+            color: green;
+        }
+        #contenedor-quienes-somos {
+            display: flex;
+            border: 2px solid red;
+            justify-content: space-around;
+        }
+        #texto-quienes-somos,#imagen-quienes-somos {
+            width: 40%;
+        }
+        .titulo {
+            font-family: Arial, Helvetica, sans-serif;
+             text-align: center;
+              color: red;
+               font-size: 2em;
+               padding: 10px;
+               text-shadow: 3px 3px 3px black;
+        }
+        #texto-quienes-somos {
+            padding: 10px;
+        }
+        #contenedor-nuestros-clientes {
+            display: flex;
+            border: 2px solid blue;
+            justify-content: space-around;
+        }
+        #nuestros-clientes {
+              background-color: antiquewhite;
+        }
+        section {
+            padding: 10px;
+        }
+        .cliente img {
+            width: 33%;
+            border-radius: 50%;
+        }
+        .cliente {
+            box-shadow: 3px 3px 3px black;
+            width: 25%;
+            background-color: white;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .cliente p {
+            font-style: italic;
+        }
+        #contenedor-donde-estamos {
+            display: flex;
+        }
+        footer {
+            display: flex; 
+            background-color: 
+            lightgrey; padding: 20px;
+            justify-content: space-around;
+            color: white;
+        }
+        footer div {
+            width: 30%;
+            display: flex;
+        }
+        footer div h2 {
+            text-align: center;
+            color: white; 
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+        }
+    
+        footer a {
+            text-decoration: none;
+            color: white;
+
+        }
+        #nuestros-servicios {
+            background-color: antiquewhite;
+        }
+        #contenedor-nuestros-servicios {
+            display: flex;
+            border: 2px solid green;
+            padding: 10px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .servicio {
+            width: 30%;
+            border: 2px solid blue;
+            text-align: center;
+        }
+        .servicio img {
+            width: 50%;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Talleres BOSCO</h1>
+    </header>
+    <nav>
+        <a class="item-menu" href="#"quienes-somos>
+            Quienes Somos
+        </a>
+         <a class="item-menu" href="#"donde-estamos>
+            Donde estamos
+        </a>
+        <a class="item-menu" href="#">
+            Que hacemos
+        </a>
+        <a class="item-menu" href="#">
+            Contacto
+        </a>
+    </nav>
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes Somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+            <p id="texto-quienes-somos">
+                Somos una empresa de Alcazar fundada en 1995 Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas maiores asperiores distinctio voluptates facere saepe animi esse id sint at nostrum provident eos accusamus eum soluta voluptatem ad, dolorem quia.
+            </p>
+            <img src="https://cdn2.hubspot.net/hubfs/500845/Im%C3%A1genes_Post/Septiembre/taller-mecanico.jpg" alt="" id="imagen-quienes-somos">
+        </div>
+    </section>
+    <section id="nuestros-clientes">
+        <h1 class="titulo">
+            Nuestros clientes
+        </h1>
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente">
+                <img src="/images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+             <div class="cliente">
+                <img src="/images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+             <div class="cliente">
+                <img src="/images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+        </div>
+    </section>
+    <div id="contenedor">
+        <div class="hijo" id="h1">
+            Hijo 1
+        </div>
+        <div class="hijo" id="h2">
+            Hijo 2
+        </div>
+        
+        <div class="hijo" id="h3">
+            Hijo 3
+        </div>
+        <section id="donde-estamos">
+            <h1 class="titulo">
+                Donde estamos
+            </h1>
+            <div id="contenedor-donde-estamos">
+                <div id="texto-donde-estamos">
+                    <p>
+                        Estamos en la avenida de los Institutos
+                        S/N</p>
+                        <p>
+                            13600 Alcazar de San Juan
+                        </p>
+                        <p>
+                            Ciudad Real (España)
+                        </p>
+                </div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3083.4423837810723!2d-3.224483323448284!3d39.3914965716228!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765544907995!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" frameborder="0"></iframe>
+            </div>
+            <sections id="nuestros-servicios">
+                <h1 class="titulo">
+                    Nuestros servicios
+                </h1>
+                <div id="contenedor-nuestros-servicios">
+                    <div class="servicio">
+                        <p>Equilibrado de Ruedas</p>
+                        <img src="https://hiperroad.es/wp-content/uploads//2019/12/equilibrado-de-las-ruedas.jpg" alt="">
+                    </div>
+                    <div class="servicio">
+                        <p>Cambio de Ruedas</p>
+                        <img src="https://hiperroad.es/wp-content/uploads//2019/12/equilibrado-de-las-ruedas.jpg" alt="">
+                    </div>
+                    <div class="servicio">
+                        <p>Cambio de aceite</p>
+                        <img src="https://hiperroad.es/wp-content/uploads//2019/12/equilibrado-de-las-ruedas.jpg" alt="">
+                    </div>
+                     <div class="servicio">
+                        <p>Repuestos</p>
+                        <img src="https://hiperroad.es/wp-content/uploads//2019/12/equilibrado-de-las-ruedas.jpg" alt="">
+                    </div>
+                     <div class="servicio">
+                        <p>Cambio de chasis</p>
+                        <img src="https://hiperroad.es/wp-content/uploads//2019/12/equilibrado-de-las-ruedas.jpg" alt="">
+                    </div>
+                     <div class="servicio">
+                        <p>Chapa y pintura</p>
+                        <img src="https://hiperroad.es/wp-content/uploads//2019/12/equilibrado-de-las-ruedas.jpg" alt="">
+                    </div>
+                </div>
+            </sections>
+        </section>
+        <footer>
+            <div id="redes-sociales">
+                <h2>Redes Sociales</h2>
+                <ul>
+                    <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                    <li><a href="http://www.facebook.com/talleresbosco">X</a></li>
+                    <li><a href="http://www.facebook.com/talleresbosco">Instagram</a></li>
+                </ul>
+            </div>
+            <div id="contacto">
+                <h2>Contacto</h2>
+                <p>
+                <a href="tel:926-457878">926-457878</a>
+                </p>
+                <p>
+                <a href="email:talleresbosco@gmail.com"></a>
+                </p>
+                <p>
+                    Dirección: Avda.Los Instituots s/n
+                </p>
+            </div>
+            <div id="aviso-legal">
+                <h2>Aviso Legal</h2>
+                <p>Todo el contenido está protegido por </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
